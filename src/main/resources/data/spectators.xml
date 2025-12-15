@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spectatorEntries>
+    <!-- Match 7 entries -->
+    <spectatorEntry>
+        <spectatorId>SPX20019</spectatorId>
+        <matchId>MCH07</matchId>
+        <entryTime>2025-06-27T18:35:00</entryTime>
+        <gate>Gate B2</gate>
+        <ticketNumber>TK-10032-AGD</ticketNumber>
+        <age>42</age>
+        <nationality>Zimbabwe</nationality>
+        <ticketType>Standard</ticketType>
+        <seatLocation>
+            <tribune>North</tribune>
+            <bloc>F</bloc>
+            <rang>17</rang>
+            <siege>21</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20007</spectatorId>
+        <matchId>MCH07</matchId>
+        <entryTime>2025-06-27T18:40:00</entryTime>
+        <gate>Gate A1</gate>
+        <ticketNumber>TK-10033-AGD</ticketNumber>
+        <age>38</age>
+        <nationality>Nigeria</nationality>
+        <ticketType>VIP</ticketType>
+        <seatLocation>
+            <tribune>East</tribune>
+            <bloc>B</bloc>
+            <rang>3</rang>
+            <siege>18</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20020</spectatorId>
+        <matchId>MCH07</matchId>
+        <entryTime>2025-06-27T18:42:00</entryTime>
+        <gate>Gate C3</gate>
+        <ticketNumber>TK-10034-AGD</ticketNumber>
+        <age>23</age>
+        <nationality>Morocco</nationality>
+        <ticketType>Student</ticketType>
+        <seatLocation>
+            <tribune>West</tribune>
+            <bloc>E</bloc>
+            <rang>24</rang>
+            <siege>10</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20003</spectatorId>
+        <matchId>MCH07</matchId>
+        <entryTime>2025-06-27T18:45:00</entryTime>
+        <gate>Gate C3</gate>
+        <ticketNumber>TK-10035-AGD</ticketNumber>
+        <age>45</age>
+        <nationality>Egypt</nationality>
+        <ticketType>Standard</ticketType>
+        <seatLocation>
+            <tribune>West</tribune>
+            <bloc>C</bloc>
+            <rang>15</rang>
+            <siege>8</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <!-- Match 8 entries -->
+    <spectatorEntry>
+        <spectatorId>SPX20001</spectatorId>
+        <matchId>MCH08</matchId>
+        <entryTime>2025-06-29T19:00:00</entryTime>
+        <gate>Gate A1</gate>
+        <ticketNumber>TK-10036-AGD</ticketNumber>
+        <age>34</age>
+        <nationality>Morocco</nationality>
+        <ticketType>VIP</ticketType>
+        <seatLocation>
+            <tribune>East</tribune>
+            <bloc>A</bloc>
+            <rang>5</rang>
+            <siege>12</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20021</spectatorId>
+        <matchId>MCH08</matchId>
+        <entryTime>2025-06-29T19:05:00</entryTime>
+        <gate>Gate D4</gate>
+        <ticketNumber>TK-10037-AGD</ticketNumber>
+        <age>35</age>
+        <nationality>Angola</nationality>
+        <ticketType>Standard</ticketType>
+        <seatLocation>
+            <tribune>South</tribune>
+            <bloc>I</bloc>
+            <rang>26</rang>
+            <siege>4</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20022</spectatorId>
+        <matchId>MCH08</matchId>
+        <entryTime>2025-06-29T19:10:00</entryTime>
+        <gate>Gate B2</gate>
+        <ticketNumber>TK-10038-AGD</ticketNumber>
+        <age>27</age>
+        <nationality>Zambia</nationality>
+        <ticketType>Standard</ticketType>
+        <seatLocation>
+            <tribune>North</tribune>
+            <bloc>G</bloc>
+            <rang>14</rang>
+            <siege>16</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20007</spectatorId>
+        <matchId>MCH08</matchId>
+        <entryTime>2025-06-29T19:12:00</entryTime>
+        <gate>Gate A1</gate>
+        <ticketNumber>TK-10039-AGD</ticketNumber>
+        <age>38</age>
+        <nationality>Nigeria</nationality>
+        <ticketType>VIP</ticketType>
+        <seatLocation>
+            <tribune>East</tribune>
+            <bloc>B</bloc>
+            <rang>3</rang>
+            <siege>18</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20023</spectatorId>
+        <matchId>MCH08</matchId>
+        <entryTime>2025-06-29T19:15:00</entryTime>
+        <gate>Gate C3</gate>
+        <ticketNumber>TK-10040-AGD</ticketNumber>
+        <age>50</age>
+        <nationality>Uganda</nationality>
+        <ticketType>Standard</ticketType>
+        <seatLocation>
+            <tribune>West</tribune>
+            <bloc>F</bloc>
+            <rang>12</rang>
+            <siege>23</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <!-- Match 9 entries -->
+    <spectatorEntry>
+        <spectatorId>SPX20001</spectatorId>
+        <matchId>MCH09</matchId>
+        <entryTime>2025-07-01T20:30:00</entryTime>
+        <gate>Gate A1</gate>
+        <ticketNumber>TK-10041-AGD</ticketNumber>
+        <age>34</age>
+        <nationality>Morocco</nationality>
+        <ticketType>VIP</ticketType>
+        <seatLocation>
+            <tribune>East</tribune>
+            <bloc>A</bloc>
+            <rang>5</rang>
+            <siege>12</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20024</spectatorId>
+        <matchId>MCH09</matchId>
+        <entryTime>2025-07-01T20:35:00</entryTime>
+        <gate>Gate B2</gate>
+        <ticketNumber>TK-10042-AGD</ticketNumber>
+        <age>21</age>
+        <nationality>Morocco</nationality>
+        <ticketType>Student</ticketType>
+        <seatLocation>
+            <tribune>North</tribune>
+            <bloc>H</bloc>
+            <rang>27</rang>
+            <siege>12</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20025</spectatorId>
+        <matchId>MCH09</matchId>
+        <entryTime>2025-07-01T20:40:00</entryTime>
+        <gate>Gate D4</gate>
+        <ticketNumber>TK-10043-AGD</ticketNumber>
+        <age>39</age>
+        <nationality>Mauritania</nationality>
+        <ticketType>Standard</ticketType>
+        <seatLocation>
+            <tribune>South</tribune>
+            <bloc>J</bloc>
+            <rang>28</rang>
+            <siege>9</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20002</spectatorId>
+        <matchId>MCH09</matchId>
+        <entryTime>2025-07-01T20:42:00</entryTime>
+        <gate>Gate B2</gate>
+        <ticketNumber>TK-10044-AGD</ticketNumber>
+        <age>28</age>
+        <nationality>Algeria</nationality>
+        <ticketType>Standard</ticketType>
+        <seatLocation>
+            <tribune>North</tribune>
+            <bloc>B</bloc>
+            <rang>10</rang>
+            <siege>25</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20007</spectatorId>
+        <matchId>MCH09</matchId>
+        <entryTime>2025-07-01T20:45:00</entryTime>
+        <gate>Gate A1</gate>
+        <ticketNumber>TK-10045-AGD</ticketNumber>
+        <age>38</age>
+        <nationality>Nigeria</nationality>
+        <ticketType>VIP</ticketType>
+        <seatLocation>
+            <tribune>East</tribune>
+            <bloc>B</bloc>
+            <rang>3</rang>
+            <siege>18</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <!-- Match 10 entries -->
+    <spectatorEntry>
+        <spectatorId>SPX20001</spectatorId>
+        <matchId>MCH10</matchId>
+        <entryTime>2025-07-03T18:00:00</entryTime>
+        <gate>Gate A1</gate>
+        <ticketNumber>TK-10046-AGD</ticketNumber>
+        <age>34</age>
+        <nationality>Morocco</nationality>
+        <ticketType>VIP</ticketType>
+        <seatLocation>
+            <tribune>East</tribune>
+            <bloc>A</bloc>
+            <rang>5</rang>
+            <siege>12</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20026</spectatorId>
+        <matchId>MCH10</matchId>
+        <entryTime>2025-07-03T18:05:00</entryTime>
+        <gate>Gate C3</gate>
+        <ticketNumber>TK-10047-AGD</ticketNumber>
+        <age>44</age>
+        <nationality>Mozambique</nationality>
+        <ticketType>Standard</ticketType>
+        <seatLocation>
+            <tribune>West</tribune>
+            <bloc>G</bloc>
+            <rang>16</rang>
+            <siege>15</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20027</spectatorId>
+        <matchId>MCH10</matchId>
+        <entryTime>2025-07-03T18:10:00</entryTime>
+        <gate>Gate B2</gate>
+        <ticketNumber>TK-10048-AGD</ticketNumber>
+        <age>32</age>
+        <nationality>Morocco</nationality>
+        <ticketType>Standard</ticketType>
+        <seatLocation>
+            <tribune>North</tribune>
+            <bloc>I</bloc>
+            <rang>11</rang>
+            <siege>28</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20003</spectatorId>
+        <matchId>MCH10</matchId>
+        <entryTime>2025-07-03T18:12:00</entryTime>
+        <gate>Gate C3</gate>
+        <ticketNumber>TK-10049-AGD</ticketNumber>
+        <age>45</age>
+        <nationality>Egypt</nationality>
+        <ticketType>Standard</ticketType>
+        <seatLocation>
+            <tribune>West</tribune>
+            <bloc>C</bloc>
+            <rang>15</rang>
+            <siege>8</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20007</spectatorId>
+        <matchId>MCH10</matchId>
+        <entryTime>2025-07-03T18:15:00</entryTime>
+        <gate>Gate A1</gate>
+        <ticketNumber>TK-10050-AGD</ticketNumber>
+        <age>38</age>
+        <nationality>Nigeria</nationality>
+        <ticketType>VIP</ticketType>
+        <seatLocation>
+            <tribune>East</tribune>
+            <bloc>B</bloc>
+            <rang>3</rang>
+            <siege>18</siege>
+        </seatLocation>
+    </spectatorEntry>
+</spectatorEntries>

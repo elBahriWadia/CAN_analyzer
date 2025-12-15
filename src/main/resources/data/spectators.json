@@ -1,0 +1,498 @@
+[
+  {
+    "spectatorId": "SPX20001",
+    "matchId": "MCH01",
+    "entryTime": "2025-06-15T18:30:00",
+    "gate": "Gate A1",
+    "ticketNumber": "TK-10001-AGD",
+    "age": 34,
+    "nationality": "Morocco",
+    "ticketType": "VIP",
+    "seatLocation": {
+      "tribune": "East",
+      "bloc": "A",
+      "rang": 5,
+      "siege": 12
+    }
+  },
+  {
+    "spectatorId": "SPX20002",
+    "matchId": "MCH01",
+    "entryTime": "2025-06-15T18:35:00",
+    "gate": "Gate B2",
+    "ticketNumber": "TK-10002-AGD",
+    "age": 28,
+    "nationality": "Algeria",
+    "ticketType": "Standard",
+    "seatLocation": {
+      "tribune": "North",
+      "bloc": "B",
+      "rang": 10,
+      "siege": 25
+    }
+  },
+  {
+    "spectatorId": "SPX20003",
+    "matchId": "MCH01",
+    "entryTime": "2025-06-15T18:40:00",
+    "gate": "Gate C3",
+    "ticketNumber": "TK-10003-AGD",
+    "age": 45,
+    "nationality": "Egypt",
+    "ticketType": "Standard",
+    "seatLocation": {
+      "tribune": "West",
+      "bloc": "C",
+      "rang": 15,
+      "siege": 8
+    }
+  },
+  {
+    "spectatorId": "SPX20004",
+    "matchId": "MCH01",
+    "entryTime": "2025-06-15T18:42:00",
+    "gate": "Gate A1",
+    "ticketNumber": "TK-10004-AGD",
+    "age": 22,
+    "nationality": "Tunisia",
+    "ticketType": "Student",
+    "seatLocation": {
+      "tribune": "South",
+      "bloc": "D",
+      "rang": 20,
+      "siege": 15
+    }
+  },
+  {
+    "spectatorId": "SPX20005",
+    "matchId": "MCH01",
+    "entryTime": "2025-06-15T18:45:00",
+    "gate": "Gate B2",
+    "ticketNumber": "TK-10005-AGD",
+    "age": 30,
+    "nationality": "Senegal",
+    "ticketType": "Standard",
+    "seatLocation": {
+      "tribune": "North",
+      "bloc": "A",
+      "rang": 12,
+      "siege": 30
+    }
+  },
+  {
+    "spectatorId": "SPX20001",
+    "matchId": "MCH02",
+    "entryTime": "2025-06-17T19:00:00",
+    "gate": "Gate A1",
+    "ticketNumber": "TK-10006-AGD",
+    "age": 34,
+    "nationality": "Morocco",
+    "ticketType": "VIP",
+    "seatLocation": {
+      "tribune": "East",
+      "bloc": "A",
+      "rang": 5,
+      "siege": 12
+    }
+  },
+  {
+    "spectatorId": "SPX20006",
+    "matchId": "MCH02",
+    "entryTime": "2025-06-17T19:05:00",
+    "gate": "Gate D4",
+    "ticketNumber": "TK-10007-AGD",
+    "age": 27,
+    "nationality": "Cameroon",
+    "ticketType": "Standard",
+    "seatLocation": {
+      "tribune": "South",
+      "bloc": "E",
+      "rang": 18,
+      "siege": 22
+    }
+  },
+  {
+    "spectatorId": "SPX20007",
+    "matchId": "MCH02",
+    "entryTime": "2025-06-17T19:10:00",
+    "gate": "Gate A1",
+    "ticketNumber": "TK-10008-AGD",
+    "age": 38,
+    "nationality": "Nigeria",
+    "ticketType": "VIP",
+    "seatLocation": {
+      "tribune": "East",
+      "bloc": "B",
+      "rang": 3,
+      "siege": 18
+    }
+  },
+  {
+    "spectatorId": "SPX20002",
+    "matchId": "MCH02",
+    "entryTime": "2025-06-17T19:12:00",
+    "gate": "Gate B2",
+    "ticketNumber": "TK-10009-AGD",
+    "age": 28,
+    "nationality": "Algeria",
+    "ticketType": "Standard",
+    "seatLocation": {
+      "tribune": "North",
+      "bloc": "B",
+      "rang": 10,
+      "siege": 25
+    }
+  },
+  {
+    "spectatorId": "SPX20008",
+    "matchId": "MCH02",
+    "entryTime": "2025-06-17T19:15:00",
+    "gate": "Gate C3",
+    "ticketNumber": "TK-10010-AGD",
+    "age": 41,
+    "nationality": "Ivory Coast",
+    "ticketType": "Standard",
+    "seatLocation": {
+      "tribune": "West",
+      "bloc": "D",
+      "rang": 14,
+      "siege": 9
+    }
+  },
+  {
+    "spectatorId": "SPX20001",
+    "matchId": "MCH03",
+    "entryTime": "2025-06-19T20:00:00",
+    "gate": "Gate A1",
+    "ticketNumber": "TK-10011-AGD",
+    "age": 34,
+    "nationality": "Morocco",
+    "ticketType": "VIP",
+    "seatLocation": {
+      "tribune": "East",
+      "bloc": "A",
+      "rang": 5,
+      "siege": 12
+    }
+  },
+  {
+    "spectatorId": "SPX20009",
+    "matchId": "MCH03",
+    "entryTime": "2025-06-19T20:05:00",
+    "gate": "Gate B2",
+    "ticketNumber": "TK-10012-AGD",
+    "age": 25,
+    "nationality": "Ghana",
+    "ticketType": "Student",
+    "seatLocation": {
+      "tribune": "North",
+      "bloc": "C",
+      "rang": 22,
+      "siege": 17
+    }
+  },
+  {
+    "spectatorId": "SPX20010",
+    "matchId": "MCH03",
+    "entryTime": "2025-06-19T20:08:00",
+    "gate": "Gate D4",
+    "ticketNumber": "TK-10013-AGD",
+    "age": 52,
+    "nationality": "South Africa",
+    "ticketType": "Standard",
+    "seatLocation": {
+      "tribune": "South",
+      "bloc": "F",
+      "rang": 16,
+      "siege": 11
+    }
+  },
+  {
+    "spectatorId": "SPX20003",
+    "matchId": "MCH03",
+    "entryTime": "2025-06-19T20:10:00",
+    "gate": "Gate C3",
+    "ticketNumber": "TK-10014-AGD",
+    "age": 45,
+    "nationality": "Egypt",
+    "ticketType": "Standard",
+    "seatLocation": {
+      "tribune": "West",
+      "bloc": "C",
+      "rang": 15,
+      "siege": 8
+    }
+  },
+  {
+    "spectatorId": "SPX20011",
+    "matchId": "MCH03",
+    "entryTime": "2025-06-19T20:15:00",
+    "gate": "Gate A1",
+    "ticketNumber": "TK-10015-AGD",
+    "age": 19,
+    "nationality": "Morocco",
+    "ticketType": "Student",
+    "seatLocation": {
+      "tribune": "East",
+      "bloc": "E",
+      "rang": 25,
+      "siege": 5
+    }
+  },
+  {
+    "spectatorId": "SPX20001",
+    "matchId": "MCH04",
+    "entryTime": "2025-06-21T18:30:00",
+    "gate": "Gate A1",
+    "ticketNumber": "TK-10016-AGD",
+    "age": 34,
+    "nationality": "Morocco",
+    "ticketType": "VIP",
+    "seatLocation": {
+      "tribune": "East",
+      "bloc": "A",
+      "rang": 5,
+      "siege": 12
+    }
+  },
+  {
+    "spectatorId": "SPX20012",
+    "matchId": "MCH04",
+    "entryTime": "2025-06-21T18:35:00",
+    "gate": "Gate B2",
+    "ticketNumber": "TK-10017-AGD",
+    "age": 33,
+    "nationality": "Mali",
+    "ticketType": "Standard",
+    "seatLocation": {
+      "tribune": "North",
+      "bloc": "A",
+      "rang": 9,
+      "siege": 20
+    }
+  },
+  {
+    "spectatorId": "SPX20007",
+    "matchId": "MCH04",
+    "entryTime": "2025-06-21T18:40:00",
+    "gate": "Gate A1",
+    "ticketNumber": "TK-10018-AGD",
+    "age": 38,
+    "nationality": "Nigeria",
+    "ticketType": "VIP",
+    "seatLocation": {
+      "tribune": "East",
+      "bloc": "B",
+      "rang": 3,
+      "siege": 18
+    }
+  },
+  {
+    "spectatorId": "SPX20013",
+    "matchId": "MCH04",
+    "entryTime": "2025-06-21T18:42:00",
+    "gate": "Gate C3",
+    "ticketNumber": "TK-10019-AGD",
+    "age": 29,
+    "nationality": "Burkina Faso",
+    "ticketType": "Standard",
+    "seatLocation": {
+      "tribune": "West",
+      "bloc": "B",
+      "rang": 11,
+      "siege": 14
+    }
+  },
+  {
+    "spectatorId": "SPX20002",
+    "matchId": "MCH04",
+    "entryTime": "2025-06-21T18:45:00",
+    "gate": "Gate B2",
+    "ticketNumber": "TK-10020-AGD",
+    "age": 28,
+    "nationality": "Algeria",
+    "ticketType": "Standard",
+    "seatLocation": {
+      "tribune": "North",
+      "bloc": "B",
+      "rang": 10,
+      "siege": 25
+    }
+  },
+  {
+    "spectatorId": "SPX20001",
+    "matchId": "MCH05",
+    "entryTime": "2025-06-23T19:30:00",
+    "gate": "Gate A1",
+    "ticketNumber": "TK-10021-AGD",
+    "age": 34,
+    "nationality": "Morocco",
+    "ticketType": "VIP",
+    "seatLocation": {
+      "tribune": "East",
+      "bloc": "A",
+      "rang": 5,
+      "siege": 12
+    }
+  },
+  {
+    "spectatorId": "SPX20014",
+    "matchId": "MCH05",
+    "entryTime": "2025-06-23T19:35:00",
+    "gate": "Gate D4",
+    "ticketNumber": "TK-10022-AGD",
+    "age": 48,
+    "nationality": "Kenya",
+    "ticketType": "Standard",
+    "seatLocation": {
+      "tribune": "South",
+      "bloc": "G",
+      "rang": 19,
+      "siege": 7
+    }
+  },
+  {
+    "spectatorId": "SPX20015",
+    "matchId": "MCH05",
+    "entryTime": "2025-06-23T19:40:00",
+    "gate": "Gate B2",
+    "ticketNumber": "TK-10023-AGD",
+    "age": 24,
+    "nationality": "Morocco",
+    "ticketType": "Student",
+    "seatLocation": {
+      "tribune": "North",
+      "bloc": "D",
+      "rang": 21,
+      "siege": 19
+    }
+  },
+  {
+    "spectatorId": "SPX20003",
+    "matchId": "MCH05",
+    "entryTime": "2025-06-23T19:42:00",
+    "gate": "Gate C3",
+    "ticketNumber": "TK-10024-AGD",
+    "age": 45,
+    "nationality": "Egypt",
+    "ticketType": "Standard",
+    "seatLocation": {
+      "tribune": "West",
+      "bloc": "C",
+      "rang": 15,
+      "siege": 8
+    }
+  },
+  {
+    "spectatorId": "SPX20007",
+    "matchId": "MCH05",
+    "entryTime": "2025-06-23T19:45:00",
+    "gate": "Gate A1",
+    "ticketNumber": "TK-10025-AGD",
+    "age": 38,
+    "nationality": "Nigeria",
+    "ticketType": "VIP",
+    "seatLocation": {
+      "tribune": "East",
+      "bloc": "B",
+      "rang": 3,
+      "siege": 18
+    }
+  },
+  {
+    "spectatorId": "SPX20001",
+    "matchId": "MCH06",
+    "entryTime": "2025-06-25T20:00:00",
+    "gate": "Gate A1",
+    "ticketNumber": "TK-10026-AGD",
+    "age": 34,
+    "nationality": "Morocco",
+    "ticketType": "VIP",
+    "seatLocation": {
+      "tribune": "East",
+      "bloc": "A",
+      "rang": 5,
+      "siege": 12
+    }
+  },
+  {
+    "spectatorId": "SPX20016",
+    "matchId": "MCH06",
+    "entryTime": "2025-06-25T20:05:00",
+    "gate": "Gate C3",
+    "ticketNumber": "TK-10027-AGD",
+    "age": 36,
+    "nationality": "Libya",
+    "ticketType": "Standard",
+    "seatLocation": {
+      "tribune": "West",
+      "bloc": "A",
+      "rang": 8,
+      "siege": 13
+    }
+  },
+  {
+    "spectatorId": "SPX20017",
+    "matchId": "MCH06",
+    "entryTime": "2025-06-25T20:08:00",
+    "gate": "Gate B2",
+    "ticketNumber": "TK-10028-AGD",
+    "age": 31,
+    "nationality": "Morocco",
+    "ticketType": "Standard",
+    "seatLocation": {
+      "tribune": "North",
+      "bloc": "E",
+      "rang": 13,
+      "siege": 24
+    }
+  },
+  {
+    "spectatorId": "SPX20002",
+    "matchId": "MCH06",
+    "entryTime": "2025-06-25T20:10:00",
+    "gate": "Gate B2",
+    "ticketNumber": "TK-10029-AGD",
+    "age": 28,
+    "nationality": "Algeria",
+    "ticketType": "Standard",
+    "seatLocation": {
+      "tribune": "North",
+      "bloc": "B",
+      "rang": 10,
+      "siege": 25
+    }
+  },
+  {
+    "spectatorId": "SPX20018",
+    "matchId": "MCH06",
+    "entryTime": "2025-06-25T20:15:00",
+    "gate": "Gate D4",
+    "ticketNumber": "TK-10030-AGD",
+    "age": 26,
+    "nationality": "Tanzania",
+    "ticketType": "Student",
+    "seatLocation": {
+      "tribune": "South",
+      "bloc": "H",
+      "rang": 23,
+      "siege": 6
+    }
+  },
+  {
+    "spectatorId": "SPX20001",
+    "matchId": "MCH07",
+    "entryTime": "2025-06-27T18:30:00",
+    "gate": "Gate A1",
+    "ticketNumber": "TK-10031-AGD",
+    "age": 34,
+    "nationality": "Morocco",
+    "ticketType": "VIP",
+    "seatLocation": {
+      "tribune": "East",
+      "bloc": "A",
+      "rang": 5,
+      "siege": 12
+    }
+  }
+]
